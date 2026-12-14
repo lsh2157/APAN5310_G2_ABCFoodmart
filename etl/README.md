@@ -26,7 +26,7 @@ The script also converts a legacy `delivery` movement label to `replenishment` d
 2. Run `ABC_Foodmart_Synthetic_Data.ipynb` using the outputs from the first notebook to generate the remaining operational tables.
 3. Download or place all 18 final CSV files in the input folders expected by the import script: `abc_foodmart_output/` and `ABC_Foodmart_12_Synthetic_Tables/`.
 4. Create the PostgreSQL database and execute the schema in the `sql/` folder.
-5. Install the Python dependency `psycopg2` (for example, `psycopg2-binary`) and review the connection settings near the top of `import_abc_foodmart.py`. The current defaults are localhost, port 5433, database `abc_foodmart_checkpoint4`, and user `postgres`; adjust them to match your PostgreSQL setup.
+5. Install the Python dependency `psycopg2` (for example, `psycopg2-binary`) and review the connection settings near the top of `import_abc_foodmart.py`. The current defaults are localhost, port 5433, database `ABC_Foodmart_Final`, and user `postgres`; adjust them to match your PostgreSQL setup.
 6. Run `python import_abc_foodmart.py` from the directory containing the expected input folders.
 
 The import script expects all 18 CSV files and an empty set of destination tables. Review its input paths and database connection settings before running it. The complete prepared dataset is linked from [data/README.md](../data/README.md).
