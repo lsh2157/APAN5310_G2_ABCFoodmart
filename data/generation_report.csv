@@ -1,0 +1,13 @@
+table,rows
+store_locations,160
+suppliers,12
+supplier_products,42794
+employee_shifts,780
+inventory,71805
+product_placements,71805
+purchase_orders,600
+purchase_order_items,3600
+deliveries,720
+delivery_items,4320
+inventory_movements,326791
+operating_expenses,300
