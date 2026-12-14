@@ -4,7 +4,7 @@ The ABC Foodmart database contains **18 CSV tables**, corresponding to the 18 ta
 
 ## Complete prepared dataset
 
-[**Download the complete ABC Foodmart dataset (18 CSV files) from Google Drive**](https://drive.google.com/drive/folders/1T7Wl4tJBmdFqdf-JQSkcVde0ygudQev-?usp=sharing)
+[**Download the complete ABC Foodmart dataset (18 CSV files) from Google Drive**](https://drive.google.com/drive/folders/1wn1SDJtC1BWMSXmhdQC-yCblZ_kRNciS?usp=sharing)
 
 The prepared dataset combines:
 - **5 source-derived tables** extracted and transformed from the public dunnhumby Complete Journey dataset.
